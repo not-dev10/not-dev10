@@ -44,6 +44,18 @@ A full-stack e-commerce platform using React, TypeScript, Express, and Supabase.
 ### [Cardio AI India](https://github.com/not-dev10/cardio-ai-india)
 An in-progress healthcare project exploring cardiac risk prediction and health-report analysis for the Indian context.
 
+## Collaboration
+
+Public repositories I collaborate on:
+
+- [coderavi1612/TransitOps-odoo](https://github.com/coderavi1612/TransitOps-odoo)
+- [Dhairya2326/UndhiyuProject](https://github.com/Dhairya2326/UndhiyuProject)
+- [hitarthombre/code-club-website](https://github.com/hitarthombre/code-club-website)
+- [Luciifer71/FinLens-AI-Transparent-Financial-Readiness-Platform](https://github.com/Luciifer71/FinLens-AI-Transparent-Financial-Readiness-Platform)
+- [Luciifer71/TETRA015](https://github.com/Luciifer71/TETRA015)
+- [Priyansh2604/FMS](https://github.com/Priyansh2604/FMS)
+- [vraj2kk5/SEM4-PROJECT](https://github.com/vraj2kk5/SEM4-PROJECT)
+
 ## Goals & aspirations
 
 - Keep growing as a full-stack developer by building and shipping complete, thoughtful products.
