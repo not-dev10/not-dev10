@@ -2,9 +2,9 @@
 
 # Hi, I'm Patel Dev Rajivkumar 👋
 
-### Full-stack developer exploring practical AI
+### Aspiring Java backend developer, building practical software
 
-I build useful software that makes everyday tasks simpler, from browser tools to web applications and AI-focused projects.
+I'm growing my Java backend skills by building useful software, while exploring full-stack development and practical AI.
 
 [![GitHub](https://img.shields.io/badge/GitHub-not--dev10-181717?style=for-the-badge&logo=github)](https://github.com/not-dev10)
 
@@ -14,11 +14,12 @@ I build useful software that makes everyday tasks simpler, from browser tools to
 
 ## About me
 
-I'm a developer interested in full-stack engineering and applying technology to real-world problems. My projects include a Chrome extension for managing course materials, an e-commerce platform, and an AI-focused healthcare concept.
+I'm an aspiring Java backend developer focused on learning by building. I enjoy creating practical software, from browser tools and web applications to AI-focused projects, and I'm working toward designing reliable backend systems.
 
 ## Tech stack
 
 **Languages**  
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -58,10 +59,10 @@ Public repositories I collaborate on:
 
 ## Goals & aspirations
 
-- Keep growing as a full-stack developer by building and shipping complete, thoughtful products.
-- Explore practical, responsible uses of AI and machine learning.
-- Create technology that can make everyday workflows, learning, and healthcare more accessible.
-- Work toward becoming an engineer who can take meaningful ideas from an early concept to a reliable product.
+- Grow as a Java backend developer by learning through hands-on projects.
+- Build reliable backend systems and strengthen my software engineering fundamentals.
+- Keep exploring practical, responsible uses of AI and machine learning.
+- Create technology that makes everyday workflows, learning, and healthcare more accessible.
 
 ---
 
